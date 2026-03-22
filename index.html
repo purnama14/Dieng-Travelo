@@ -1,0 +1,357 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Dieng Travelo - Temukan paket wisata dan petualangan terbaik ke Dieng, Jawa Tengah dan rasakan sensasi liburan tanpa ribet.">
+    <title>Dieng Travelo | Jelajahi Pesona Alam Jawa</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="img/logo.png">
+    <link rel="apple-touch-icon" href="img/logo.png">
+    
+    <!-- Google Fonts: Plus Jakarta Sans for premium modern look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Phosphor Icons: Clean & modern icon set -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="img/logo.png" alt="D'Travelo Logo" class="brand-logo" style="max-height: 48px; width: auto;">
+                Dieng<span>Travelo</span>
+            </a>
+            
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Menu">
+                <i class="ph ph-list"></i>
+            </button>
+            
+            <nav class="nav-links" id="nav-links">
+                <a href="index.html" class="active">Beranda</a>
+                <a href="katalog.html">Paket Trip</a>
+                <a href="index.html#promo">Promo</a>
+                <a href="tentang.html">Tentang Kami</a>
+            </nav>
+            
+            <a href="#kontak" class="btn-primary-outline nav-cta">Hubungi Kami</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <!-- Example High Quality Image representing Sunrise / Mountains -->
+            <img src="img/hero_sunrise.png" alt="Pemandangan Dieng Sunrise" loading="lazy">
+            <div class="hero-overlay"></div>
+        </div>
+        
+        <div class="container hero-content">
+            <!-- Hero Typography -->
+            <h1 class="hero-headline">Jelajahi Pesona Dieng dan Jawa, <span>Tanpa Ribet.</span></h1>
+            <p class="hero-subheadline">Dari cantiknya <i>Golden Sunrise Sikunir</i> hingga eksotisme rute Selatan Jawa. Kami siapkan perjalanan tak terlupakan, Anda tinggal bawa koper dan senyuman.</p>
+            
+            <!-- Glassmorphism Search Bar -->
+            <div class="search-glassmorphism">
+                <form class="search-form" action="katalog.html" method="GET">
+                    
+                    <div class="search-input-group">
+                        <i class="ph ph-map-pin"></i>
+                        <div class="input-wrapper">
+                            <label for="destinasi">Destinasi / Paket</label>
+                            <input type="text" id="destinasi" name="destinasi" placeholder="Mau liburan ke mana?" required>
+                        </div>
+                    </div>
+                    
+                    <div class="divider"></div>
+                    
+                    <div class="search-input-group">
+                        <i class="ph ph-calendar-blank"></i>
+                        <div class="input-wrapper">
+                            <label for="bulan">Bulan Keberangkatan</label>
+                            <select id="bulan" name="bulan">
+                                <option value="" disabled selected>Pilih Bulan</option>
+                                <option value="jan">Januari</option>
+                                <option value="feb">Februari</option>
+                                <option value="mar">Maret</option>
+                                <option value="apr">April</option>
+                                <option value="may">Mei</option>
+                                <option value="jun">Juni</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="btn-primary search-btn">
+                        <i class="ph ph-magnifying-glass"></i> Cari Trip
+                    </button>
+                    
+                </form>
+            </div>
+            
+            <!-- Scroll Indicator -->
+            <div class="scroll-indicator">
+                <p>Scroll ke bawah</p>
+                <i class="ph ph-caret-down"></i>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- Promo Section -->
+    <section id="promo" class="promo-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge">Penawaran Menarik</span>
+                <h2>Promo Trip Spesial Bulan Ini</h2>
+                <p>Klaim diskon liburanmu sekarang sebelum kehabisan!</p>
+            </div>
+            
+            <div class="promo-grid">
+                <!-- Promo Card 1 -->
+                <div class="promo-card">
+                    <img src="img/promo_family.png" alt="Promo Rombongan" loading="lazy">
+                    <div class="promo-content">
+                        <div class="promo-tag">Diskon 20%</div>
+                        <h3>Paket Rombongan Keluarga</h3>
+                        <p>Dapatkan potongan harga khusus untuk pemesanan minimal 5 Pax Private Tour.</p>
+                        <a href="https://wa.me/6282220302441?text=Halo%20Admin,%20saya%20tertarik%20dengan%20Promo%20Keluarga" class="btn-primary-outline btn-sm" target="_blank">Klaim Promo <i class="ph ph-arrow-right"></i></a>
+                    </div>
+                </div>
+                <!-- Promo Card 2 -->
+                <div class="promo-card">
+                    <img src="img/promo_sikunir.png" alt="Promo Sikunir" loading="lazy">
+                    <div class="promo-content">
+                        <div class="promo-tag">Cashback Rp 50.000</div>
+                        <h3>Open Trip Sikunir Ceria</h3>
+                        <p>Cashback langsung untuk 10 pendaftar pertama bulan ini.</p>
+                        <a href="https://wa.me/6282220302441?text=Halo%20Admin,%20saya%20tertarik%20Promo%20Sikunir" class="btn-primary-outline btn-sm" target="_blank">Klaim Promo <i class="ph ph-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kategori Trip / Product Section -->
+    <section id="katalog" class="trip-section">
+        <div class="container">
+            <div class="section-header center">
+                <h2>Pilih Petualanganmu</h2>
+                <p>Tersedia berbagai pilihan paket wisata yang dirancang khusus untuk memenuhi gaya liburan Anda.</p>
+            </div>
+            
+            <div class="trip-categories">
+                <!-- Open Trip Category Card -->
+                <div class="category-card" style="background-image: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.8)), url('img/cat_open_trip.png');">
+                    <div class="cat-content">
+                        <h3>Open Trip Premium</h3>
+                        <p>Bergabung dengan traveler lain, dapat teman baru, liburan hemat, dan seru-seruan bareng di Dieng.</p>
+                        <ul class="cat-features">
+                            <li><i class="ph-fill ph-check-circle"></i> Jadwal Pasti Tiap Weekend</li>
+                            <li><i class="ph-fill ph-check-circle"></i> Harga Sangat Terjangkau</li>
+                            <li><i class="ph-fill ph-check-circle"></i> Best for Solo & Couple</li>
+                        </ul>
+                        <a href="katalog.html" class="btn-primary">Lihat Jadwal Open Trip</a>
+                    </div>
+                </div>
+                
+                <!-- Private Tour Category Card -->
+                <div class="category-card" style="background-image: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.8)), url('img/cat_private_tour.png');">
+                    <div class="cat-content">
+                        <h3>Private Eksklusif</h3>
+                        <p>Nikmati privasi penuh dan fleksibilitas jadwal liburan bersama keluarga atau rekan kerja Anda.</p>
+                        <ul class="cat-features">
+                            <li><i class="ph-fill ph-check-circle"></i> Bebas Pilih Tanggal</li>
+                            <li><i class="ph-fill ph-check-circle"></i> Custom Itinerary</li>
+                            <li><i class="ph-fill ph-check-circle"></i> Mobil Private & VIP Service</li>
+                        </ul>
+                        <a href="katalog.html" class="btn-primary-outline" style="border-color: white; color: white;">Rakit Private Tour</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tentang Kami Section -->
+    <section id="tentang" class="about-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <img src="img/about_dieng.png" alt="Tentang Wisata Dieng" loading="lazy" class="rounded-image shadow-lg">
+                    <div class="experience-badge">
+                        <h3>100%</h3>
+                        <p>Lokal & Autentik</p>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <span class="badge">Visi & Misi</span>
+                    <h2>Menyentuh Hati, Menjelajah Nusantara</h2>
+                    <blockquote class="vision-quote">
+                        "Menjadi agen perjalanan terkemuka yang menjadi jembatan utama bagi wisatawan untuk mengeksplorasi keajaiban Dieng dan destinasi unggulan lainnya di nusantara dengan pelayanan yang menyentuh hati serta berkelanjutan."
+                    </blockquote>
+                    
+                    <h3 class="mission-title">Komitmen Misi Dieng Travelo:</h3>
+                    <ul class="mission-list">
+                        <li>
+                            <div class="mission-icon"><i class="ph-fill ph-star"></i></div>
+                            <div>
+                                <strong>Pelayanan Prima</strong>
+                                <p>Menyediakan paket perjalanan yang aman, nyaman, dan terorganisir dengan standar kualitas tinggi bagi setiap tamu.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="mission-icon"><i class="ph-fill ph-compass"></i></div>
+                            <div>
+                                <strong>Pengalaman Autentik</strong>
+                                <p>Menyajikan paket wisata yang mengangkat kearifan lokal, budaya, dan keindahan alam Dieng secara mendalam.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="mission-icon"><i class="ph-fill ph-lightbulb"></i></div>
+                            <div>
+                                <strong>Inovasi Produk</strong>
+                                <p>Terus mengembangkan rute dan aktivitas wisata kreatif yang memberikan pengalaman berbeda dari agen konvensional.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="mission-icon"><i class="ph-fill ph-leaf"></i></div>
+                            <div>
+                                <strong>Pariwisata Berkelanjutan</strong>
+                                <p>Mendukung pelestarian lingkungan dan pemberdayaan ekonomi masyarakat lokal di setiap destinasi perjalanan.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="mission-icon"><i class="ph-fill ph-device-mobile"></i></div>
+                            <div>
+                                <strong>Digitalisasi & Kemudahan</strong>
+                                <p>Mempermudah akses pemesanan dan komunikasi melalui teknologi untuk penglaman transaksi yang transparan dan cepat.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimoni Pelanggan -->
+    <section class="testimonial-section bg-gray">
+        <div class="container">
+            <div class="section-header center">
+                <span class="badge">Testimoni</span>
+                <h2>Kata Mereka Tentang Kami</h2>
+            </div>
+            
+            <div class="testi-grid">
+                <div class="testi-card">
+                    <div class="stars">
+                        <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+                    </div>
+                    <p class="quote">"Pelayanannya luar biasa! Guide-nya ramah banget, dokumentasinya keren parah. Sunrise sikunir bener-bener magis!"</p>
+                    <div class="user-info">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Rina" loading="lazy">
+                        <div>
+                            <h4>Rina Wijaya</h4>
+                            <span>Open Trip Dieng</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testi-card">
+                    <div class="stars">
+                        <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+                    </div>
+                    <p class="quote">"Private tour bareng keluarga sangat nyaman. Mobil diupgrade gratis jadi lebih lega, makanan enak-enak. Recommended!"</p>
+                    <div class="user-info">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Budi" loading="lazy">
+                        <div>
+                            <h4>Budi Santoso</h4>
+                            <span>Private Tour Selatan Jawa</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testi-card">
+                    <div class="stars">
+                        <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+                    </div>
+                    <p class="quote">"Gak nyesel pilih Travelo. Semua udah diurusin dari tiket kereta sampai homestay. Liburan paling effortless yang pernah ada."</p>
+                    <div class="user-info">
+                        <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Sarah" loading="lazy">
+                        <div>
+                            <h4>Sarah Amalia</h4>
+                            <span>Open Trip Dieng</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer & Floating WA -->
+    <footer id="kontak" class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="katalog.html" class="logo">
+                        <img src="img/logo.png" alt="D'Travelo Logo" class="brand-logo" style="max-height: 48px; width: auto;">
+                        Dieng<span>Travelo</span>
+                    </a>
+                    <p>Partner perjalanan terbaik Anda untuk mengeksplorasi pesona alam Dieng dan kota-kota eksotis di Jawa. Liburan aman, nyaman, dan tak terlupakan.</p>
+                    <div class="social-links">
+                        <a href="katalog.html" aria-label="Instagram"><i class="ph-fill ph-instagram-logo"></i></a>
+                        <a href="katalog.html" aria-label="Facebook"><i class="ph-fill ph-facebook-logo"></i></a>
+                        <a href="katalog.html" aria-label="TikTok"><i class="ph-fill ph-tiktok-logo"></i></a>
+                        <a href="katalog.html" aria-label="YouTube"><i class="ph-fill ph-youtube-logo"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Layanan Kami</h4>
+                    <ul>
+                        <li><a href="open-trip.html">Open Trip Dieng</a></li>
+                        <li><a href="private-tour.html">Private Tour Dieng</a></li>
+                        <li><a href="selatan-jawa.html">Eksplor Selatan Jawa</a></li>
+                        <li><a href="custom-itinerary.html">Custom Itinerary</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Informasi</h4>
+                    <ul>
+                        <li><a href="tentang.html">Tentang Kami</a></li>
+                        <li><a href="syarat.html">Syarat & Ketentuan</a></li>
+                        <li><a href="privasi.html">Kebijakan Privasi</a></li>
+                        <li><a href="faq.html">FAQ / Bantuan</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h4>Hubungi Kami</h4>
+                    <ul>
+                        <li><i class="ph-fill ph-whatsapp-logo"></i> 0822-2030-2441</li>
+                        <li><i class="ph-fill ph-envelope-simple"></i> disyanagroup@gmail.com</li>
+                        <li><i class="ph-fill ph-map-pin"></i> Jl. Raya Dieng - Wanayasa, Batur RT 02/08, Banjarnegara 53456</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Dieng Travelo. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Live Chat (WA) -->
+    <a href="https://wa.me/6282220302441?text=Halo%20Admin%20Dieng%20Travelo,%20saya%20mau%20bertanya..." class="floating-wa" target="_blank" aria-label="Chat via WhatsApp">
+        <i class="ph-fill ph-whatsapp-logo"></i>
+    </a>
+
+    <!-- Custom Scripts -->
+    <script src="js/main.js"></script>
+</body>
+</html>
+
